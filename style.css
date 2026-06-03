@@ -1,0 +1,21 @@
+table, tr, td, td{
+    margin-top: 5rem;
+    margin-left: 5rem;
+    background-color: #427fef;
+    color: #ffff;
+    border-color: #c4dcf3;
+}
+
+tbody tr:nth-child(odd) td {
+    background-color: green;
+
+}
+.box{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    background-color: rgb(191, 33, 33);
+    margin-left: 5rem;
+    margin-top: 5rem;
+    box-shadow: 10px 10px lightgrey;
+}
